@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+span {
+    padding: 4px;
+    color: "white";
+    position: absolute;
+}

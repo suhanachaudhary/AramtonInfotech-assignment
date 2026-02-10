@@ -1,0 +1,25 @@
+
+
+### **Problem: Toast Notification Component in React**
+
+Build a reusable Toast Notification Component in React. 
+
+The component should meet the following requirements:
+• A toast should display a message and a type (success, error, info, warning).
+• Toasts should auto-dismiss after 3 seconds.
+• Multiple toasts should be supported at the same time.
+• Each toast should also have a manual close button.
+• The solution should be modular and reusable.
+Optional Follow-up Enhancements:
+• Add animations (fade-in, fade-out).
+• Allow custom duration per toast.
+• Provide a useToast() hook for triggering notifications programmatically.
+What will be evaluated:
+• Component-based design and reusability.
+• Proper state management with React hooks.
+• Ability to handle multiple toasts (array state management).
+• Correct cleanup of timers (setTimeout in useEffect).
+• Code readability and structure.
+• Handling of edge cases (manual close before auto-dismiss).
+
+Time limit is 1 hour 30 minutes (Use of Any AI or Google is not allowed)
